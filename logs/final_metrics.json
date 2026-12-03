@@ -1,0 +1,13 @@
+{
+  "best_epoch": 91,
+  "val_loss": 2.8522247834639116,
+  "val_map50": 0.34453805768460777,
+  "ap50_per_class": {
+    "circuit_board": 0.9131,
+    "microchip": 0.0383,
+    "capacitor": 0.0822
+  },
+  "train_images": 175,
+  "val_images": 44,
+  "parameters": 6707944
+}
