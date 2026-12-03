@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/raw_images/ 
+runs/ 
+vector_store/
